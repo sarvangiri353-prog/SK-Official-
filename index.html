@@ -329,23 +329,3 @@ footer{padding:20px;color:#777;font-size:13px}
 <footer>© 2026 SK OFFICIAL | Made With ❤️ By SK</footer>
 </body>
 </html>eactionStart=0,reactionTimer;
-function startReaction(){$('reactionText').textContent='तैयार... हरे रंग के लिए रुको';$('reactionResult').textContent='';clearTimeout(reactionTimer);reactionTimer=setTimeout(()=>{$('reactionText').textContent='अब क्लिक करो!';$('reactionText').style.color='#35d46a';reactionStart=Date.now()},1000+Math.random()*3000)}
-function hitReaction(){if(!reactionStart){$('reactionResult').textContent='पहले हरे संकेत का इंतजार करो।';return}$('reactionResult').textContent='Reaction time: '+(Date.now()-reactionStart)+' ms';reactionStart=0;$('reactionText').style.color=''}
-function testAnswer(n){$('testMsg').textContent=n===20?'✅ सही जवाब!':'❌ दोबारा कोशिश करो।'}
-function showFileName(){let f=$('notesFile').files[0];$('fileMsg').textContent=f?'Selected: '+f.name:'पहले file चुनें।'}
-function addComment(){let t=$('comment').value.trim();if(!t)return;let arr=JSON.parse(localStorage.skComments||'[]');arr.unshift(t);localStorage.skComments=JSON.stringify(arr.slice(0,30));$('comment').value='';renderComments()}
-function renderComments(){let a=JSON.parse(localStorage.skComments||'[]');$('comments').innerHTML='';a.forEach(t=>{let p=document.createElement('p');p.textContent='💬 '+t;$('comments').appendChild(p)})}renderComments();
-function galleryPreview(e){$('gallery').innerHTML='';[...e.target.files].slice(0,12).forEach(f=>{let u=URL.createObjectURL(f),img=document.createElement('img');img.src=u;img.alt='Gallery image';img.style.cssText='width:100%;height:120px;object-fit:cover;border-radius:10px';$('gallery').appendChild(img)})}
-function calculate(){let s=$('calc').value.trim();if(!/^[0-9+\-*/().% ]+$/.test(s)){$('calcResult').textContent='केवल गणितीय अंक और + - * / ( ) लिखें।';return}try{$('calcResult').textContent='Answer: '+Function('"use strict";return ('+s+')')()}catch(e){$('calcResult').textContent='Invalid expression'}}
-let secs=0,watchTimer;function showWatch(){$('watch').textContent=String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0')}
-function startWatch(){if(!watchTimer)watchTimer=setInterval(()=>{secs++;showWatch()},1000)}function stopWatch(){clearInterval(watchTimer);watchTimer=null}function resetWatch(){stopWatch();secs=0;showWatch()}
-async function getWeather(){ $('weather').textContent='Loading...';try{let r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=28.61&longitude=77.20&current=temperature_2m,weather_code');let j=await r.json();$('weather').textContent='Delhi: '+j.current.temperature_2m+'°C | Weather code: '+j.current.weather_code}catch(e){$('weather').textContent='Weather load नहीं हुआ। Internet check करें।'}}
-function addTodo(){let t=$('todoInput').value.trim();if(!t)return;let li=document.createElement('li');li.textContent=t+' ';let b=document.createElement('button');b.textContent='Done';b.onclick=()=>li.remove();li.appendChild(b);$('todoList').appendChild(li);$('todoInput').value=''}
-function searchSite(){let q=$('siteSearch').value.toLowerCase(),hits=[...document.querySelectorAll('main section')].filter(s=>s.innerText.toLowerCase().includes(q));$('searchResult').textContent=q?(hits.length?'Found '+hits.length+' section(s).':'No section found.'):'Type to search.';if(q&&hits[0])hits[0].scrollIntoView({behavior:'smooth',block:'start'})}
-function speak(){let u=new SpeechSynthesisUtterance('Welcome to S K Official. Subscribe, like and keep learning.');u.lang='en-IN';speechSynthesis.speak(u)}function stopSpeak(){speechSynthesis.cancel()}
-function copyLink(){copyText($('channelLink').value);$('copyMsg').textContent='Copy request sent.'}
-function demoAdmin(){ $('adminMsg').textContent=$('adminPin').value==='1234'?'Demo unlocked. This is not secure authentication.':'Incorrect demo PIN.'}
-function clearLocalData(){if(confirm('इस browser में सेव demo comments, bio और visit count हटाएँ?')){['skComments','skBio','skVisits'].forEach(k=>localStorage.removeItem(k));location.reload()}}
-</script>
-</body>
-</html>
