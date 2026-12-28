@@ -3,161 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SK OFFICIAL - 2.0</title>
+<title>SK OFFICIAL</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{background:#0a0a0f;color:#fff;overflow-x:hidden}
-header{background:linear-gradient(135deg,#6a11cb,#2575fc);padding:25px 15px;text-align:center;position:sticky;top:0;z-index:100}
-header h1{font-size:32px;letter-spacing:2px}
-header p{opacity:.8;font-size:14px;margin-top:5px}
-.search-box{margin:15px auto 0;max-width:400px;display:flex;background:#fff;border-radius:30px;overflow:hidden}
-.search-box input{flex:1;padding:12px 15px;border:none;outline:none;font-size:15px;color:#000}
-.search-box button{background:#ffcc00;border:none;padding:0 20px;font-weight:bold;cursor:pointer}
-nav{display:flex;justify-content:center;gap:10px;padding:15px;flex-wrap:wrap}
-nav a{background:#1e1e2e;color:#fff;text-decoration:none;padding:10px 18px;border-radius:20px;font-size:14px;border:1px solid #333}
-nav a:hover{background:#2575fc}
-.hero{text-align:center;padding:40px 20px;background:radial-gradient(circle,#2a0a5e,#0a0a0f)}
-.hero h2{font-size:28px;margin-bottom:10px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f0f0f;color:#fff;text-align:center}
+header{background:linear-gradient(135deg,#6a11cb,#2575fc);padding:30px 15px}
+header h1{font-size:32px}
+header p{opacity:.8;margin-top:5px}
+.hero{padding:40px 20px}
+.hero h2{font-size:26px;margin-bottom:10px}
 .hero h2 span{color:#ffcc00}
-.hero p{color:#aaa;max-width:500px;margin:0 auto;line-height:1.6}
-.btn{display:inline-block;margin-top:20px;background:#ffcc00;color:#000;padding:13px 30px;border-radius:30px;font-weight:bold;text-decoration:none;font-size:16px}
-.section{padding:30px 15px;max-width:900px;margin:0 auto}
-.section h3{font-size:22px;margin-bottom:15px;border-left:4px solid #ffcc00;padding-left:10px}
-.about{background:#15151f;border-radius:15px;padding:20px;display:flex;gap:15px;align-items:center}
-.about img{width:90px;height:90px;border-radius:50%;object-fit:cover;border:3px solid #ffcc00}
-.about p{color:#bbb;line-height:1.6;font-size:14px}
-.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-.gallery img{width:100%;height:120px;object-fit:cover;border-radius:12px}
-.videos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.video-card{background:#1e1e2e;border-radius:12px;overflow:hidden}
-.video-card img{width:100%;height:130px;object-fit:cover}
-.video-card div{padding:12px}
-.video-card b{font-size:14px}
-.video-card p{font-size:12px;color:#aaa;margin-top:4px}
-.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#15151f;padding:20px;border-radius:15px;text-align:center;border:1px solid #222}
-.card h4{margin:10px 0 5px}
-.card p{font-size:13px;color:#aaa}
-footer{text-align:center;padding:25px;color:#777;font-size:13px}
+.hero p{color:#aaa;line-height:1.6}
+.btn{display:inline-block;margin-top:20px;background:#ffcc00;color:#000;padding:12px 28px;border-radius:30px;font-weight:bold;text-decoration:none}
+.section{padding:25px 15px}
+.card{background:#1e1e1e;padding:20px;border-radius:12px;margin:10px auto;max-width:400px}
+footer{padding:20px;color:#777;font-size:13px}
 </style>
 </head>
 <body>
-
 <header>
 <h1>SK OFFICIAL ✨</h1>
 <p>Welcome To My Official Website</p>
-<div class="search-box">
-<input type="text" id="searchInput" placeholder="Search karo... Videos, Gallery..." onkeyup="searchFun()">
-<button onclick="searchFun()">Search</button>
-</div>
 </header>
-
-<nav>
-<a href="#home">🏠 Home</a>
-<a href="#about">👤 About</a>
-<a href="#gallery">🖼️ Gallery</a>
-<a href="#videos">🎥 Videos</a>
-<a href="#services">⭐ Services</a>
-</nav>
-
-<div class="hero" id="home">
-<h2>Hello Dosto! 👋 <br><span>Main Hu SK</span></h2>
-<p>Yahan milega aapko best content, videos, photos aur bahut kuch. Website ko explore karo aur enjoy karo!</p>
-<a class="btn" href="#videos">▶️ Videos Dekho</a>
+<div class="hero">
+<h2>Hello Dosto! 👋<br><span>Main Hu SK</span></h2>
+<p>Yahan milega aapko best content aur bahut kuch.</p>
+<a class="btn" href="#">▶️ Videos Dekho</a>
 </div>
-
-<div class="section" id="about">
-<h3>👤 About Me</h3>
-<div class="about">
-<img src="https://via.placeholder.com/150" alt="SK">
-<div>
-<b>SK - Creator & Influencer</b>
-<p>Namaste! Main SK hu. Mera kaam hai aapke liye entertaining aur informative content banana. Follow karo aur support karte raho! ❤️</p>
+<div class="section">
+<div class="card"><h3>🎥 Videos</h3><p>Latest videos yahan milegi</p></div>
+<div class="card"><h3>🖼️ Photos</h3><p>Best photos aur gallery</p></div>
+<div class="card"><h3>⭐ Services</h3><p>Editing aur Promotion</p></div>
 </div>
-</div>
-</div>
-
-<div class="section" id="gallery">
-<h3>🖼️ Photo Gallery</h3>
-<div class="gallery">
-<img src="https://picsum.photos/300/300?random=1">
-<img src="https://picsum.photos/300/300?random=2">
-<img src="https://picsum.photos/300/300?random=3">
-<img src="https://picsum.photos/300/300?random=4">
-<img src="https://picsum.photos/300/300?random=5">
-<img src="https://picsum.photos/300/300?random=6">
-</div>
-</div>
-
-<div class="section" id="videos">
-<h3>🎥 My Latest Videos</h3>
-<div class="videos">
-<div class="video-card"><img src="https://picsum.photos/400/250?random=11"><div><b>My New Vlog 🔥</b><p>Best vlog ever - Dekhna mat bhulna</p></div></div>
-<div class="video-card"><img src="https://picsum.photos/400/250?random=12"><div><b>Funny Moments 😂</b><p>Hasi nahi rukegi is video me</p></div></div>
-<div class="video-card"><img src="https://picsum.photos/400/250?random=13"><div><b>Behind The Scenes 🎬</b><p>Kaise banti hai meri videos?</p></div></div>
-<div class="video-card"><img src="https://picsum.photos/400/250?random=14"><div><b>Q & A Video ❓</b><p>Aapke sawalo ke jawab</p></div></div>
-</div>
-</div>
-
-<div class="section" id="services">
-<h3>⭐ Services</h3>
-<div class="services">
-<div class="card"><h4>🎥 Video Editing</h4><p>Professional editing service</p></div>
-<div class="card"><h4>📸 Photoshoot</h4><p>Best photoshoot ideas</p></div>
-<div class="card"><h4>📱 Promotion</h4><p>Apna page promote karwao</p></div>
-<div class="card"><h4>💡 Ideas</h4><p>Content ideas aur tips</p></div>
-</div>
-</div>
-
-<footer>
-<p>© 2026 SK OFFICIAL | Made With ❤️ By SK</p>
-<p>All Rights Reserved</p>
-</footer>
-
-<script>
-function searchFun(){
-let v=document.getElementById("searchInput").value.toLowerCase();
-if(v.includes("video")){document.getElementById("videos").scrollIntoView({behavior:"smooth"})}
-else if(v.includes("photo")||v.includes("gallery")){document.getElementById("gallery").scrollIntoView({behavior:"smooth"})}
-else if(v.includes("about")){document.getElementById("about").scrollIntoView({behavior:"smooth"})}
-}
-</script>
-
+<footer>© 2026 SK OFFICIAL | Made With ❤️ By SK</footer>
 </body>
-</html>t="searchSite()"><p id="searchResult"></p></div>
- <div class="tile"><h3>Voice Welcome</h3><button onclick="speak()">🔊 बोलकर सुनाओ</button><button onclick="stopSpeak()">Stop Voice</button></div>
- <div class="tile"><h3>Copy YouTube Link</h3><input id="channelLink" value="https://www.youtube.com/@SK_THING"><button onclick="copyLink()">Copy Link</button><p id="copyMsg"></p></div>
- <div class="tile"><h3>Download / Print</h3><button onclick="window.print()">Save Website as PDF</button><p class="small">Browser के Print मेन्यू में Save as PDF चुनें।</p></div>
-</div></section>
-
-<section class="card"><h2>🏆 Leaderboard (Demo)</h2><table><tr><th>Rank</th><th>Player</th><th>Points</th></tr><tr><td>🥇 1</td><td>SK - Sarvan</td><td>250</td></tr><tr><td>🥈 2</td><td>Anshal</td><td>180</td></tr><tr><td>🥉 3</td><td>Arun</td><td>150</td></tr></table><p class="small">ये उदाहरण के अंक हैं, live game data नहीं।</p></section>
-
-<section id="admin" class="card"><h2>⚙️ Admin / Website Settings</h2><p>यह front-end demo है। असली admin login, user accounts, shared comments, live chat और public voting के लिए secure backend/database जरूरी है। HTML में password रखने से वेबसाइट सुरक्षित नहीं होती।</p><label>Admin demo PIN (केवल इस ब्राउज़र में)</label><input id="adminPin" type="password" placeholder="Demo PIN: 1234"><button onclick="demoAdmin()">Unlock demo settings</button><p id="adminMsg"></p><button class="secondary" onclick="clearLocalData()">Clear local demo data</button></section>
-</main>
-<footer>© <span id="year"></span> SK OFFICIAL • Made by Sarvan Kumar<br><span class="small">Keep learning • Keep creating</span></footer>
-
-<div id="popup"><div class="card"><h2>👑 Welcome to SK OFFICIAL</h2><p>Gaming • Coding • Learning</p><button onclick="document.getElementById('popup').remove()">Enter Website</button></div></div>
-
-<script>
-const $=id=>document.getElementById(id);
-function tick(){let d=new Date();$('clock').textContent=d.toLocaleTimeString();$('date').textContent=d.toLocaleDateString();$('year').textContent=d.getFullYear()}
-setInterval(tick,1000);tick();
-let visits=+(localStorage.skVisits||0)+1;localStorage.skVisits=visits;$('visits').textContent=visits;
-function toggleTheme(){document.body.classList.toggle('light')}
-function toggleLang(){alert('Language switch demo: most content is currently in Hindi/English mixed format.')}
-async function shareSite(){if(navigator.share){try{await navigator.share({title:document.title,url:location.href})}catch(e){}}else{copyText(location.href)}}
-function copyText(t){if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>alert('Copied!'));else alert('Copy this: '+t)}
-function saveBio(){localStorage.skBio=$('bio').value;$('bioMsg').textContent='Bio saved on this browser.'}
-$('bio').value=localStorage.skBio||$('bio').value;
-function previewPhoto(e){let f=e.target.files[0];if(f){let u=URL.createObjectURL(f);$('photoPreview').src=u;$('photoPreview').style.display='block'}}
-function loadVideo(input,frame){let id=$(input).value.trim();if(/^[\w-]{11}$/.test(id))$(frame).src='https://www.youtube.com/embed/'+id;else alert('Valid 11-character YouTube video ID डालें।')}
-function rps(user){let a=['Rock','Paper','Scissors'],c=a[Math.floor(Math.random()*3)],w=user===c?'Draw!':((user==='Rock'&&c==='Scissors')||(user==='Paper'&&c==='Rock')||(user==='Scissors'&&c==='Paper'))?'You win!':'Computer wins!';$('rpsResult').textContent='You: '+user+' | Computer: '+c+' — '+w}
-function quiz(ok){$('quizMsg').textContent=ok?'✅ सही जवाब!':'❌ फिर कोशिश करो।'}
-let cells=Array(9).fill(''),turn='X',finished=false;
-function drawBoard(){let b=$('board');b.innerHTML='';cells.forEach((v,i)=>{let x=document.createElement('button');x.textContent=v||' ';x.style.minHeight='55px';x.onclick=()=>playCell(i);b.appendChild(x)})}
-function playCell(i){if(cells[i]||finished)return;cells[i]=turn;let wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];drawBoard();if(wins.some(w=>w.every(n=>cells[n]===turn))){$('tttMsg').textContent=turn+' जीत गया!';finished=true}else if(cells.every(Boolean)){$('tttMsg').textContent='Draw!';finished=true}else{turn=turn==='X'?'O':'X';$('tttMsg').textContent=turn+' की बारी'}}
-function resetTTT(){cells=Array(9).fill('');turn='X';finished=false;$('tttMsg').textContent='X की बारी';drawBoard()}resetTTT();
-let reactionStart=0,reactionTimer;
+</html>eactionStart=0,reactionTimer;
 function startReaction(){$('reactionText').textContent='तैयार... हरे रंग के लिए रुको';$('reactionResult').textContent='';clearTimeout(reactionTimer);reactionTimer=setTimeout(()=>{$('reactionText').textContent='अब क्लिक करो!';$('reactionText').style.color='#35d46a';reactionStart=Date.now()},1000+Math.random()*3000)}
 function hitReaction(){if(!reactionStart){$('reactionResult').textContent='पहले हरे संकेत का इंतजार करो।';return}$('reactionResult').textContent='Reaction time: '+(Date.now()-reactionStart)+' ms';reactionStart=0;$('reactionText').style.color=''}
 function testAnswer(n){$('testMsg').textContent=n===20?'✅ सही जवाब!':'❌ दोबारा कोशिश करो।'}
