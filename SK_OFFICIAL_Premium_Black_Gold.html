@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>SK OFFICIAL | Sarvan Kumar</title>
+<style>
+:root{--bg:#080808;--panel:#141414;--panel2:#1c1c1c;--gold:#d8ad54;--gold2:#ffdf91;--text:#f7f1e5;--muted:#b9ad96;--line:#49391d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#282012 0,#090909 38%,#050505 100%);color:var(--text);font-family:system-ui,Arial,sans-serif}
+body.light{--bg:#f4f0e7;--panel:#fff;--panel2:#eee7d8;--text:#211b10;--muted:#665b48;--line:#c9ad72;background:#f4f0e7;color:var(--text)}
+header{padding:34px 16px 24px;text-align:center;background:linear-gradient(135deg,#080808,#30230d,#080808);border-bottom:1px solid var(--gold);position:relative;overflow:hidden}
+.brand{font-size:clamp(38px,8vw,70px);font-weight:950;letter-spacing:4px;color:var(--gold2);text-shadow:0 0 18px #c28a27}
+header p{color:#eee0bd;margin:8px 0}.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold2);padding:6px 13px;border-radius:30px;margin:5px;font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:#0b0b0bee;backdrop-filter:blur(10px);display:flex;gap:8px;overflow:auto;padding:10px;border-bottom:1px solid var(--line)}
+nav a{white-space:nowrap;color:var(--gold2);text-decoration:none;padding:8px 12px;border:1px solid #58431e;border-radius:20px;font-size:13px}
+main{max-width:1100px;margin:auto;padding:16px}.hero{padding:24px;text-align:center;border:1px solid var(--gold);border-radius:18px;background:linear-gradient(130deg,#17120a,#080808)}
+h1,h2,h3{color:var(--gold2)}.hero h1{font-size:clamp(26px,5vw,44px);margin:5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:16px;padding:17px;margin:14px 0;box-shadow:0 8px 24px #0005}
+.card h2{margin-top:0;border-bottom:1px solid var(--line);padding-bottom:9px}
+button,.btn{background:linear-gradient(135deg,#f1d18a,#b7832d);color:#171006;border:0;border-radius:9px;padding:10px 14px;font-weight:800;cursor:pointer;margin:4px}
+button.secondary{background:#252018;color:var(--gold2);border:1px solid var(--gold)}
+input,textarea,select{background:#090909;color:#fff;border:1px solid #80632c;border-radius:8px;padding:11px;width:100%;margin:5px 0}
+body.light input,body.light textarea{background:white;color:#222}
+.small{font-size:13px;color:var(--muted)}.gold{color:var(--gold2)}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:130px}
+.stat{font-size:25px;color:var(--gold2);font-weight:900}.tile{padding:12px;border-radius:12px;background:#090909;border:1px solid var(--line);text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.gallery div{min-height:105px;border:1px dashed var(--gold);border-radius:10px;display:grid;place-items:center;color:var(--muted);padding:10px}
+iframe{max-width:100%;border:1px solid var(--gold);border-radius:10px}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line)}
+#popup{position:fixed;inset:0;background:#000c;z-index:20;display:grid;place-items:center;padding:18px}
+#popup .card{max-width:420px;text-align:center;border:1px solid var(--gold)}
+.hidden{display:none!important}a{color:var(--gold2)}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid var(--line);padding:9px;text-align:left}
+progress{width:100%;accent-color:var(--gold)}
+@media print{nav,button,#popup{display:none!important}body{background:white;color:black}.card{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">SK OFFICIAL</div><p>⭐ SARVAN KUMAR ⭐</p>
+ <span class="badge">PREMIUM BLACK & GOLD</span><span class="badge">WELCOME TO MY WEBSITE</span>
+</header>
+<nav>
+ <a href="#home">Home</a><a href="#profile">Profile</a><a href="#video">Videos</a><a href="#games">Games</a><a href="#study">Study</a><a href="#social">Social</a><a href="#tools">Tools</a><a href="#admin">Admin</a>
+</nav>
+<main>
+<section id="home" class="hero">
+ <h1>Welcome to SK OFFICIAL</h1><p>Gaming • Coding • Learning • Entertainment</p>
+ <div class="row"><div class="tile">🕒 <div id="clock" class="stat">--:--:--</div><small>Live Clock</small></div><div class="tile">📅 <div id="date" class="stat">--</div><small>Today's Date</small></div><div class="tile">👀 <div id="visits" class="stat">1</div><small>This browser's visits</small></div></div>
+ <button onclick="shareSite()">↗ Share Website</button><button class="secondary" onclick="toggleTheme()">☀/☾ Theme</button><button class="secondary" onclick="toggleLang()">हिंदी / English</button>
+ <p class="small">Visitor count is stored only in this browser. A true public visitor counter needs a server.</p>
+</section>
+
+<section id="profile" class="card">
+ <h2>👤 My Profile</h2><div class="row"><div><div class="tile"><div style="font-size:55px">👑</div><b>Sarvan Kumar</b><p class="small">SK OFFICIAL</p></div></div><div><p>My name is <b>Sarvan Kumar</b>. My interests are <b>Coding</b> and <b>Gaming</b>.</p><p>Friends: Anshal and Arun</p><label>Update your bio</label><textarea id="bio" rows="2">Coding and Gaming lover!</textarea><button onclick="saveBio()">Save Bio</button><p id="bioMsg" class="small"></p></div></div>
+ <label>Profile photo (choose from your device)</label><input type="file" accept="image/*" onchange="previewPhoto(event)"><img id="photoPreview" alt="Profile preview" style="max-width:130px;display:none;border-radius:50%">
+</section>
+
+<section id="video" class="card">
+ <h2>🎬 Video Centre</h2><div class="grid">
+ <div><h3>Free Fire</h3><iframe width="100%" height="190" src="https://www.youtube.com/embed/pswdTJ59fdQ" title="Free Fire video" allowfullscreen></iframe></div>
+ <div><h3>BGMI</h3><p class="small">Apna YouTube video ID yahan lagao.</p><input id="bgmiId" placeholder="BGMI YouTube video ID"><button onclick="loadVideo('bgmiId','bgmiFrame')">Load video</button><iframe id="bgmiFrame" width="100%" height="190" title="BGMI video" allowfullscreen></iframe></div>
+ <div><h3>Roblox</h3><input id="robloxId" placeholder="Roblox YouTube video ID"><button onclick="loadVideo('robloxId','robloxFrame')">Load video</button><iframe id="robloxFrame" width="100%" height="190" title="Roblox video" allowfullscreen></iframe></div>
+ </div>
+</section>
+
+<section id="games" class="card"><h2>🎮 Gaming Zone</h2><div class="grid">
+ <div class="tile"><h3>Rock Paper Scissors</h3><button onclick="rps('Rock')">🪨 Rock</button><button onclick="rps('Paper')">📄 Paper</button><button onclick="rps('Scissors')">✂ Scissors</button><p id="rpsResult"></p></div>
+ <div class="tile"><h3>Tic Tac Toe</h3><div id="board" class="grid" style="grid-template-columns:repeat(3,1fr)"></div><p id="tttMsg">X की बारी</p><button onclick="resetTTT()">Restart</button></div>
+ <div class="tile"><h3>Quick Quiz</h3><p>HTML का पूरा नाम किससे जुड़ा है?</p><button onclick="quiz(false)">High Text Machine Language</button><button onclick="quiz(true)">HyperText Markup Language</button><p id="quizMsg"></p></div>
+ <div class="tile"><h3>Reaction Test</h3><p id="reactionText">Start दबाओ, फिर हरे बॉक्स पर क्लिक करो।</p><button onclick="startReaction()">Start</button><button class="secondary" onclick="hitReaction()">I clicked!</button><p id="reactionResult"></p></div>
+</div></section>
+
+<section id="study" class="card"><h2>📚 Study Centre – Class 9</h2><div class="grid">
+ <div class="tile"><h3>Maths Chapter 14</h3><p>पृष्ठीय क्षेत्रफल और आयतन</p><p>घन: TSA = 6a², आयतन = a³</p><p>घनाभ: TSA = 2(lb+bh+hl), आयतन = lbh</p><p>बेलन: CSA = 2πrh, आयतन = πr²h</p><p>शंकु: CSA = πrl, आयतन = ⅓πr²h</p><p>गोला: क्षेत्रफल = 4πr², आयतन = ⁴⁄₃πr³</p><p>अर्धगोला: TSA = 3πr², आयतन = ⅔πr³</p><button onclick="window.print()">Print / Save PDF</button></div>
+ <div class="tile"><h3>Study Notes</h3><p>अपने नोट्स की फाइल चुनकर यहाँ लिंक बना सकते हो।</p><input type="file" id="notesFile"><button onclick="showFileName()">Select Notes</button><p id="fileMsg"></p></div>
+ <div class="tile"><h3>Online Test</h3><p>5 × 4 = ?</p><button onclick="testAnswer(20)">20</button><button onclick="testAnswer(25)">25</button><p id="testMsg"></p></div>
+</div></section>
+
+<section id="social" class="card"><h2>🌐 Social Zone</h2>
+<div class="row">
+<a class="btn" href="https://whatsapp.com/channel/0029Vb9SCgY0AgW2ZTEgzX0F" target="_blank" rel="noopener">WhatsApp Channel</a>
+<a class="btn" href="https://www.youtube.com/@SK_THING" target="_blank" rel="noopener">YouTube</a>
+<a class="btn" href="https://instagram.com/sk_thing" target="_blank" rel="noopener">Instagram</a>
+</div>
+<h3>Comments / Feedback (इस डिवाइस पर सेव)</h3><textarea id="comment" placeholder="Apna message likho..."></textarea><button onclick="addComment()">Post Comment</button><div id="comments"></div>
+<h3>Photo Gallery</h3><input type="file" accept="image/*" multiple onchange="galleryPreview(event)"><div id="gallery" class="gallery"><div>अपनी फोटो चुनें</div></div>
+</section>
+
+<section id="tools" class="card"><h2>🧰 Useful Tools</h2><div class="grid">
+ <div class="tile"><h3>Calculator</h3><input id="calc" placeholder="जैसे 25*(4+2)"><button onclick="calculate()">Calculate</button><p id="calcResult"></p></div>
+ <div class="tile"><h3>Stopwatch</h3><div id="watch" class="stat">00:00</div><button onclick="startWatch()">Start</button><button onclick="stopWatch()">Stop</button><button onclick="resetWatch()">Reset</button></div>
+ <div class="tile"><h3>Weather</h3><p id="weather">मौसम देखने के लिए बटन दबाएँ।</p><button onclick="getWeather()">Delhi Weather</button><p class="small">इंटरनेट आवश्यक है।</p></div>
+ <div class="tile"><h3>To-Do List</h3><input id="todoInput" placeholder="आज का काम"><button onclick="addTodo()">Add</button><ul id="todoList"></ul></div>
+ <div class="tile"><h3>Search this site</h3><input id="siteSearch" placeholder="जैसे games, study..." oninput="searchSite()"><p id="searchResult"></p></div>
+ <div class="tile"><h3>Voice Welcome</h3><button onclick="speak()">🔊 बोलकर सुनाओ</button><button onclick="stopSpeak()">Stop Voice</button></div>
+ <div class="tile"><h3>Copy YouTube Link</h3><input id="channelLink" value="https://www.youtube.com/@SK_THING"><button onclick="copyLink()">Copy Link</button><p id="copyMsg"></p></div>
+ <div class="tile"><h3>Download / Print</h3><button onclick="window.print()">Save Website as PDF</button><p class="small">Browser के Print मेन्यू में Save as PDF चुनें।</p></div>
+</div></section>
+
+<section class="card"><h2>🏆 Leaderboard (Demo)</h2><table><tr><th>Rank</th><th>Player</th><th>Points</th></tr><tr><td>🥇 1</td><td>SK - Sarvan</td><td>250</td></tr><tr><td>🥈 2</td><td>Anshal</td><td>180</td></tr><tr><td>🥉 3</td><td>Arun</td><td>150</td></tr></table><p class="small">ये उदाहरण के अंक हैं, live game data नहीं।</p></section>
+
+<section id="admin" class="card"><h2>⚙️ Admin / Website Settings</h2><p>यह front-end demo है। असली admin login, user accounts, shared comments, live chat और public voting के लिए secure backend/database जरूरी है। HTML में password रखने से वेबसाइट सुरक्षित नहीं होती।</p><label>Admin demo PIN (केवल इस ब्राउज़र में)</label><input id="adminPin" type="password" placeholder="Demo PIN: 1234"><button onclick="demoAdmin()">Unlock demo settings</button><p id="adminMsg"></p><button class="secondary" onclick="clearLocalData()">Clear local demo data</button></section>
+</main>
+<footer>© <span id="year"></span> SK OFFICIAL • Made by Sarvan Kumar<br><span class="small">Keep learning • Keep creating</span></footer>
+
+<div id="popup"><div class="card"><h2>👑 Welcome to SK OFFICIAL</h2><p>Gaming • Coding • Learning</p><button onclick="document.getElementById('popup').remove()">Enter Website</button></div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+function tick(){let d=new Date();$('clock').textContent=d.toLocaleTimeString();$('date').textContent=d.toLocaleDateString();$('year').textContent=d.getFullYear()}
+setInterval(tick,1000);tick();
+let visits=+(localStorage.skVisits||0)+1;localStorage.skVisits=visits;$('visits').textContent=visits;
+function toggleTheme(){document.body.classList.toggle('light')}
+function toggleLang(){alert('Language switch demo: most content is currently in Hindi/English mixed format.')}
+async function shareSite(){if(navigator.share){try{await navigator.share({title:document.title,url:location.href})}catch(e){}}else{copyText(location.href)}}
+function copyText(t){if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>alert('Copied!'));else alert('Copy this: '+t)}
+function saveBio(){localStorage.skBio=$('bio').value;$('bioMsg').textContent='Bio saved on this browser.'}
+$('bio').value=localStorage.skBio||$('bio').value;
+function previewPhoto(e){let f=e.target.files[0];if(f){let u=URL.createObjectURL(f);$('photoPreview').src=u;$('photoPreview').style.display='block'}}
+function loadVideo(input,frame){let id=$(input).value.trim();if(/^[\w-]{11}$/.test(id))$(frame).src='https://www.youtube.com/embed/'+id;else alert('Valid 11-character YouTube video ID डालें।')}
+function rps(user){let a=['Rock','Paper','Scissors'],c=a[Math.floor(Math.random()*3)],w=user===c?'Draw!':((user==='Rock'&&c==='Scissors')||(user==='Paper'&&c==='Rock')||(user==='Scissors'&&c==='Paper'))?'You win!':'Computer wins!';$('rpsResult').textContent='You: '+user+' | Computer: '+c+' — '+w}
+function quiz(ok){$('quizMsg').textContent=ok?'✅ सही जवाब!':'❌ फिर कोशिश करो।'}
+let cells=Array(9).fill(''),turn='X',finished=false;
+function drawBoard(){let b=$('board');b.innerHTML='';cells.forEach((v,i)=>{let x=document.createElement('button');x.textContent=v||' ';x.style.minHeight='55px';x.onclick=()=>playCell(i);b.appendChild(x)})}
+function playCell(i){if(cells[i]||finished)return;cells[i]=turn;let wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];drawBoard();if(wins.some(w=>w.every(n=>cells[n]===turn))){$('tttMsg').textContent=turn+' जीत गया!';finished=true}else if(cells.every(Boolean)){$('tttMsg').textContent='Draw!';finished=true}else{turn=turn==='X'?'O':'X';$('tttMsg').textContent=turn+' की बारी'}}
+function resetTTT(){cells=Array(9).fill('');turn='X';finished=false;$('tttMsg').textContent='X की बारी';drawBoard()}resetTTT();
+let reactionStart=0,reactionTimer;
+function startReaction(){$('reactionText').textContent='तैयार... हरे रंग के लिए रुको';$('reactionResult').textContent='';clearTimeout(reactionTimer);reactionTimer=setTimeout(()=>{$('reactionText').textContent='अब क्लिक करो!';$('reactionText').style.color='#35d46a';reactionStart=Date.now()},1000+Math.random()*3000)}
+function hitReaction(){if(!reactionStart){$('reactionResult').textContent='पहले हरे संकेत का इंतजार करो।';return}$('reactionResult').textContent='Reaction time: '+(Date.now()-reactionStart)+' ms';reactionStart=0;$('reactionText').style.color=''}
+function testAnswer(n){$('testMsg').textContent=n===20?'✅ सही जवाब!':'❌ दोबारा कोशिश करो।'}
+function showFileName(){let f=$('notesFile').files[0];$('fileMsg').textContent=f?'Selected: '+f.name:'पहले file चुनें।'}
+function addComment(){let t=$('comment').value.trim();if(!t)return;let arr=JSON.parse(localStorage.skComments||'[]');arr.unshift(t);localStorage.skComments=JSON.stringify(arr.slice(0,30));$('comment').value='';renderComments()}
+function renderComments(){let a=JSON.parse(localStorage.skComments||'[]');$('comments').innerHTML='';a.forEach(t=>{let p=document.createElement('p');p.textContent='💬 '+t;$('comments').appendChild(p)})}renderComments();
+function galleryPreview(e){$('gallery').innerHTML='';[...e.target.files].slice(0,12).forEach(f=>{let u=URL.createObjectURL(f),img=document.createElement('img');img.src=u;img.alt='Gallery image';img.style.cssText='width:100%;height:120px;object-fit:cover;border-radius:10px';$('gallery').appendChild(img)})}
+function calculate(){let s=$('calc').value.trim();if(!/^[0-9+\-*/().% ]+$/.test(s)){$('calcResult').textContent='केवल गणितीय अंक और + - * / ( ) लिखें।';return}try{$('calcResult').textContent='Answer: '+Function('"use strict";return ('+s+')')()}catch(e){$('calcResult').textContent='Invalid expression'}}
+let secs=0,watchTimer;function showWatch(){$('watch').textContent=String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0')}
+function startWatch(){if(!watchTimer)watchTimer=setInterval(()=>{secs++;showWatch()},1000)}function stopWatch(){clearInterval(watchTimer);watchTimer=null}function resetWatch(){stopWatch();secs=0;showWatch()}
+async function getWeather(){ $('weather').textContent='Loading...';try{let r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=28.61&longitude=77.20&current=temperature_2m,weather_code');let j=await r.json();$('weather').textContent='Delhi: '+j.current.temperature_2m+'°C | Weather code: '+j.current.weather_code}catch(e){$('weather').textContent='Weather load नहीं हुआ। Internet check करें।'}}
+function addTodo(){let t=$('todoInput').value.trim();if(!t)return;let li=document.createElement('li');li.textContent=t+' ';let b=document.createElement('button');b.textContent='Done';b.onclick=()=>li.remove();li.appendChild(b);$('todoList').appendChild(li);$('todoInput').value=''}
+function searchSite(){let q=$('siteSearch').value.toLowerCase(),hits=[...document.querySelectorAll('main section')].filter(s=>s.innerText.toLowerCase().includes(q));$('searchResult').textContent=q?(hits.length?'Found '+hits.length+' section(s).':'No section found.'):'Type to search.';if(q&&hits[0])hits[0].scrollIntoView({behavior:'smooth',block:'start'})}
+function speak(){let u=new SpeechSynthesisUtterance('Welcome to S K Official. Subscribe, like and keep learning.');u.lang='en-IN';speechSynthesis.speak(u)}function stopSpeak(){speechSynthesis.cancel()}
+function copyLink(){copyText($('channelLink').value);$('copyMsg').textContent='Copy request sent.'}
+function demoAdmin(){ $('adminMsg').textContent=$('adminPin').value==='1234'?'Demo unlocked. This is not secure authentication.':'Incorrect demo PIN.'}
+function clearLocalData(){if(confirm('इस browser में सेव demo comments, bio और visit count हटाएँ?')){['skComments','skBio','skVisits'].forEach(k=>localStorage.removeItem(k));location.reload()}}
+</script>
+</body>
+</html>
